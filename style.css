@@ -1,0 +1,22 @@
+/* 기본 레이아웃 및 터치/제스처 비활성화 설정 */
+body {
+  font-family: 'Nunito', 'Jua', sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+/* 브라우저 자체 스크롤바 감추기 */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* 피버 타임 알림 및 스킨 효과용 반짝임 이펙트 */
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 5px rgba(251, 191, 36, 0.6)); }
+  50% { filter: drop-shadow(0 0 15px rgba(251, 191, 36, 1)); }
+}
+
+.fever-glow {
+  animation: glow 1s infinite;
+}
